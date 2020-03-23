@@ -4,8 +4,10 @@
 **npm install -g @angular/cli** <br>
 atau <br>
 **npm install -g @angular/cli@latest** untuk versi terbaru
+https://user-images.githubusercontent.com/62321779/77316486-19690600-6d3c-11ea-9e71-9bb615950ff9.jpeg
 3. untuk memeriksa apakah Angular telah terinstall, kita dapat menggunakan perintah sebagai berikut : <br>
 **ng version**
+https://user-images.githubusercontent.com/62321779/77316774-95fbe480-6d3c-11ea-8238-569770051d6b.png
 
 ## Penggunaan Angular CLi
 Setelah Angular berhasil terinstall untuk membuat project baru pada komputer lokal, kita dapat melakukan langkah-langkah berikut : <br>
